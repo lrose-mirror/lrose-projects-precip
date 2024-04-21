@@ -3576,7 +3576,7 @@ phidp_sdev_interest_weight = 1;
 //
 // Type: boolean
 
-apply_rhohv_test_in_cmd = FALSE;
+apply_rhohv_test_in_cmd = TRUE;
 
 ///////////// rhohv_improv_thresh_for_power ///////////
 //
@@ -3587,7 +3587,8 @@ apply_rhohv_test_in_cmd = FALSE;
 //
 // Type: double
 
-rhohv_improv_thresh_for_power = 8;
+// rhohv_improv_thresh_for_power = 8;
+rhohv_improv_thresh_for_power = 4;
 
 ///////////// rhohv_improv_thresh_for_vel /////////////
 //
@@ -3598,7 +3599,8 @@ rhohv_improv_thresh_for_power = 8;
 //
 // Type: double
 
-rhohv_improv_thresh_for_vel = 1.5;
+// rhohv_improv_thresh_for_vel = 1.5;
+rhohv_improv_thresh_for_vel = 4;
 
 ///////////// rhohv_improv_thresh_for_phase ///////////
 //
@@ -3609,7 +3611,8 @@ rhohv_improv_thresh_for_vel = 1.5;
 //
 // Type: double
 
-rhohv_improv_thresh_for_phase = 1.25;
+// rhohv_improv_thresh_for_phase = 1.25;
+rhohv_improv_thresh_for_phase = 4;
 
 ///////////// rhohv_improv_thresh_for_rho /////////////
 //
@@ -3620,7 +3623,8 @@ rhohv_improv_thresh_for_phase = 1.25;
 //
 // Type: double
 
-rhohv_improv_thresh_for_rho = 1.25;
+// rhohv_improv_thresh_for_rho = 1.25;
+rhohv_improv_thresh_for_rho = 4;
 
 //======================================================================
 //

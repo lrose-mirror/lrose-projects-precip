@@ -1,0 +1,4 @@
+#! /bin/csh
+
+HawkEye -params /home/rsfdata/git/lrose-projects-precip/projDir/qc/params/HawkEye.qc2.check -d -f /scr/cirrus3/rsfdata/projects/precip/grids/spol/radarPolar/qc1/rate/sband/v1.0/sur/20220712/cfrad.20220712_131341.873_to_20220712_131852.221_SPOL_PrecipSur1_SUR.nc
+

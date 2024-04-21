@@ -3,7 +3,7 @@
 clear all
 close all
 
-scanType='rhi';
+scanType='sur';
 
 startDate=datetime(2022,5,25);
 endDate=datetime(2022,8,12); % This day is included
@@ -13,8 +13,8 @@ dir2=['/scr/cirrus3/rsfdata/projects/precip/grids/spol/radarPolar/qc2/rate/sband
 
 figdir=['/scr/cirrus3/rsfdata/projects/precip/grids/spol/radarPolar/qc2/rate/plots/fileComp/'];
 
-fileList1=dir([dir1,'*/*.nc']);
-fileList2=dir([dir2,'*/*.nc']);
+fileList1=dir([dir1,'2022*/*.nc']);
+fileList2=dir([dir2,'2022*/*.nc']);
 
 %% What is missing in QC1?
 
@@ -79,6 +79,11 @@ bothTime=time1(in1==1 & u1~=0);
 writetable(only1,[figdir,'filesOnlyInQC1_',scanType,'.txt']);
 writetable(only2,[figdir,'filesOnlyInQC2_',scanType,'.txt']);
 
+only1files=strcat(only1.dir1,'/',only1.file1);
+writecell(only1files',[figdir,'filesOnlyInQC1line_',scanType,'.txt'],'Delimiter',' ');
+only2files=strcat(only2.dir2,'/',only2.file2);
+writecell(only2files',[figdir,'filesOnlyInQC2line_',scanType,'.txt'],'Delimiter',' ');
+
 u1d=find(u1==0);
 u1dd=cat(1,u1d,u1d+1);
 u1dd=sort(u1dd);
@@ -91,9 +96,13 @@ dupl2=filesT2(u2dd,:);
 
 if ~isempty(dupl1)
     writetable(dupl1,[figdir,'withinOneMinQC1_',scanType,'.txt']);
+    dupl1files=strcat(dupl1.dir1,'/',dupl1.file1);
+    writecell(dupl1files',[figdir,'withinOneMinQC1line_',scanType,'.txt'],'Delimiter',' ');
 end
 if ~isempty(dupl2)
     writetable(dupl2,[figdir,'withinOneMinQC2_',scanType,'.txt']);
+    dupl2files=strcat(dupl2.dir2,'/',dupl2.file2);
+    writecell(dupl2files',[figdir,'withinOneMinQC2line_',scanType,'.txt'],'Delimiter',' ');
 end
 
 if strcmp(scanType,'sur')

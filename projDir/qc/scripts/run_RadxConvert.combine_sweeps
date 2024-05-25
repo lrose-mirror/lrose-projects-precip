@@ -1,0 +1,10 @@
+#! /bin/csh
+#
+
+cd $PROJ_DIR/qc/params
+
+RadxConvert -params RadxConvert.combine_sweeps -ag_all -debug -f /scr/cirrus3/rsfdata/projects/precip/grids/spol/radarPolar/qc2/moments/sband/corrected/sur/20220525/cfrad.20220525_034850.525_to_20220525_035103.805_SPOL_PrecipSur1_SUR.nc /scr/cirrus3/rsfdata/projects/precip/grids/spol/radarPolar/qc2/moments/sband/corrected/sur/20220525/cfrad.20220525_035104.519_to_20220525_035451.375_SPOL_PrecipSur1_SUR.nc
+
+RadxConvert -params RadxConvert.combine_sweeps -ag_all -debug -f /scr/cirrus3/rsfdata/projects/precip/grids/spol/radarPolar/qc2/moments/sband/corrected/sur/20220610/cfrad.20220610_201250.385_to_20220610_201809.949_SPOL_PrecipSur1_SUR.nc /scr/cirrus3/rsfdata/projects/precip/grids/spol/radarPolar/qc2/moments/sband/corrected/sur/20220610/cfrad.20220610_201810.663_to_20220610_201850.949_SPOL_PrecipSur1_SUR.nc
+
+RadxConvert -params RadxConvert.combine_sweeps -ag_all -debug -f /scr/cirrus3/rsfdata/projects/precip/grids/spol/radarPolar/qc2/moments/sband/corrected/sur/20220715/cfrad.20220715_091250.559_to_20220715_091618.977_SPOL_PrecipSur1_SUR.nc /scr/cirrus3/rsfdata/projects/precip/grids/spol/radarPolar/qc2/moments/sband/corrected/sur/20220715/cfrad.20220715_091619.691_to_20220715_091852.273_SPOL_PrecipSur1_SUR.nc

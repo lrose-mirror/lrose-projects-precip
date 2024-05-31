@@ -4250,6 +4250,26 @@ output_fields = {
   }
   ,
   {
+    id = VEL_PRT_SHORT,
+    name = "VEL_PRT_SHORT",
+    units = "m/s",
+    scale = 0.01,
+    bias = -320,
+    write_unfiltered = TRUE,
+    write_filtered = TRUE
+  }
+  ,
+  {
+    id = VEL_PRT_LONG,
+    name = "VEL_PRT_LONG",
+    units = "m/s",
+    scale = 0.01,
+    bias = -320,
+    write_unfiltered = TRUE,
+    write_filtered = TRUE
+  }
+  ,
+  {
     id = WIDTH,
     name = "WIDTH",
     units = "m/s",

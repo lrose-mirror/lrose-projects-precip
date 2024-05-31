@@ -1440,6 +1440,60 @@ output_fields = {
   }
   ,
   {
+    dsr_name = "VEL",
+    output_name = "VEL",
+    long_name = "doppler_velocity",
+    standard_name = "radial_velocity_of_scatterers_away_from_instrument",
+    output_units = "m/s",
+    output_encoding = OUTPUT_SHORT
+  }
+  ,
+  {
+    dsr_name = "VEL_F",
+    output_name = "VEL_F",
+    long_name = "doppler_velocity_filtered",
+    standard_name = "radial_velocity_of_scatterers_away_from_instrument",
+    output_units = "m/s",
+    output_encoding = OUTPUT_SHORT
+  }
+  ,
+  {
+    dsr_name = "VEL_PRT_SHORT",
+    output_name = "VEL_PRT_SHORT",
+    long_name = "doppler_velocity",
+    standard_name = "radial_velocity_of_scatterers_away_from_instrument",
+    output_units = "m/s",
+    output_encoding = OUTPUT_SHORT
+  }
+  ,
+  {
+    dsr_name = "VEL_PRT_SHORT_F",
+    output_name = "VEL_PRT_SHORT_F",
+    long_name = "doppler_velocity_filtered",
+    standard_name = "radial_velocity_of_scatterers_away_from_instrument",
+    output_units = "m/s",
+    output_encoding = OUTPUT_SHORT
+  }
+  ,
+  {
+    dsr_name = "VEL_PRT_LONG",
+    output_name = "VEL_PRT_LONG",
+    long_name = "doppler_velocity",
+    standard_name = "radial_velocity_of_scatterers_away_from_instrument",
+    output_units = "m/s",
+    output_encoding = OUTPUT_SHORT
+  }
+  ,
+  {
+    dsr_name = "VEL_PRT_LONG_F",
+    output_name = "VEL_PRT_LONG_F",
+    long_name = "doppler_velocity_filtered",
+    standard_name = "radial_velocity_of_scatterers_away_from_instrument",
+    output_units = "m/s",
+    output_encoding = OUTPUT_SHORT
+  }
+  ,
+  {
     dsr_name = "WIDTH",
     output_name = "WIDTH",
     long_name = "spectrum_width",

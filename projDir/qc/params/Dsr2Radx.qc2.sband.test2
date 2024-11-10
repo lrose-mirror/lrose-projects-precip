@@ -361,7 +361,7 @@ apply_georeference_corrections = FALSE;
 //
 // Type: boolean
 
-apply_censoring = FALSE;
+apply_censoring = TRUE;
 
 ///////////// censoring_fields ////////////////////////
 //

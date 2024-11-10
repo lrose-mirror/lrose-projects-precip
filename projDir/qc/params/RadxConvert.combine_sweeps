@@ -2032,7 +2032,7 @@ compression_level = 4;
 //
 // Type: string
 
-output_dir = "/scr/cirrus3/rsfdata/projects/precip/grids/spol/radarPolar/qc2/moments/sband/corrected/sur_sweeps_combined";
+output_dir = "/scr/cirrus3/rsfdata/projects/precip/grids/spol/radarPolar/qc2/rate/sband/v2.0/sur/sur_sweeps_combined";
 
 ///////////// output_filename_mode ////////////////////
 //

@@ -4330,6 +4330,16 @@ output_fields = {
   }
   ,
   {
+    id = KDP_HB,
+    name = "KDP_HB",
+    units = "deg/km",
+    scale = 0.001,
+    bias = -32,
+    write_unfiltered = TRUE,
+    write_filtered = TRUE
+  }
+  ,
+  {
     id = KDP,
     name = "KDP",
     units = "deg/km",

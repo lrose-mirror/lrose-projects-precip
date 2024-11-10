@@ -1584,6 +1584,24 @@ output_fields = {
   }
   ,
   {
+    dsr_name = "KDP_HB",
+    output_name = "KDP_HB",
+    long_name = "specific_differential_phase",
+    standard_name = "specific_differential_phase_hv",
+    output_units = "deg/km",
+    output_encoding = OUTPUT_SHORT
+  }
+  ,
+  {
+    dsr_name = "KDP_HB_F",
+    output_name = "KDP_HB_F",
+    long_name = "specific_differential_phase_filtered",
+    standard_name = "specific_differential_phase_hv",
+    output_units = "deg/km",
+    output_encoding = OUTPUT_SHORT
+  }
+  ,
+  {
     dsr_name = "DBMHC",
     output_name = "DBMHC",
     long_name = "log_power_co_polar_h",
